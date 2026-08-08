@@ -1,0 +1,6 @@
+{
+  "name": "Tamil & English TTS Reader",
+  "description": "Android built-in Text-To-Speech engine reader for text files, eBooks, and web articles with Tamil and English voice synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
